@@ -1,0 +1,5 @@
+{
+  "name": "AI Thumbnail Architect",
+  "description": "A high-CTR thumbnail strategy generator using Gemini's visual reasoning and research capabilities.",
+  "requestFramePermissions": []
+}
